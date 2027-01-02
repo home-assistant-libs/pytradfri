@@ -295,7 +295,7 @@ class APIFactory:
                 }
             )
 
-            self._psk = cast(str, await self.request(command))
+            self._psk = await self.request(command)
 
             # aiocoap has now cached our psk, so it must be reset.
             # We also no longer need the protocol, so this will clean that up.
