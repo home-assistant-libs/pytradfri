@@ -161,7 +161,7 @@ class APIFactory:
             raise ServerError("There was an error with the request.", exc) from exc
         except ConstructionRenderableError as exc:
             raise ClientError("There was an error with the request.", exc) from exc
-        except asyncio.TimeoutError as exc:
+        except TimeoutError as exc:
             await self._reset_protocol(exc)
             await self._update_credentials()
             raise RequestTimeout("Request timed out.", exc) from exc
