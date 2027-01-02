@@ -1,6 +1,6 @@
 [tool.pylint.MAIN]
 ignore = []
-py-version = "3.10"
+py-version = "3.11"
 # Use a conservative default here; 2 should speed up most setups and not hurt
 # any too bad. Override on command line as appropriate.
 extension-pkg-allow-list = "pydantic"
@@ -31,10 +31,6 @@ max-args = 9
 [tool.pylint."MESSAGES CONTROL"]
 disable = [
   "format",
-  # When Python 3.10 is the minimum version
-  # (or pydantic is updated to support the new union syntax with Python 3.9)
-  # we can remove this disable and change to the new syntax.
-  "consider-alternative-union-syntax",
   "duplicate-code",
   "locally-disabled",
   "too-few-public-methods",
@@ -79,7 +75,7 @@ testpaths = [
 ]
 
 [tool.mypy]
-python_version = "3.10"
+python_version = "3.11"
 show_error_codes = true
 follow_imports = "silent"
 ignore_missing_imports = true
@@ -105,7 +101,7 @@ module = "tests.*"
 ignore_errors = true
 
 [tool.ruff]
-target-version = "py310"
+target-version = "py311"
 
 select = [
     "ANN", # Missing type argument

@@ -1,7 +1,7 @@
 """Test Device."""
 
 from copy import deepcopy
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from typing import Any
 
 import pytest
@@ -374,7 +374,7 @@ def test_device_properties(device: Device) -> None:
     assert device.application_type == 2
     assert device.name == "Löng name containing viking lättårs [letters]"
     assert device.id == 65539
-    assert device.created_at == datetime.fromtimestamp(1509923713, tz=timezone.utc)
+    assert device.created_at == datetime.fromtimestamp(1509923713, tz=UTC)
     assert device.reachable
     assert device.path == [ROOT_DEVICES, "65539"]
 

@@ -21,7 +21,7 @@ PACKAGES = find_packages(exclude=["tests", "tests.*"])
 setup(
     name="pytradfri",
     packages=PACKAGES,
-    python_requires=">=3.10",
+    python_requires=">=3.11",
     version=VERSION,
     description="IKEA Trådfri/Tradfri API. Control and observe your "
     "lights from Python.",
@@ -42,7 +42,6 @@ setup(
         "Intended Audience :: Developers",
         "Natural Language :: English",
         "Programming Language :: Python :: 3",
-        "Programming Language :: Python :: 3.10",
         "Programming Language :: Python :: 3.11",
         "Programming Language :: Python :: 3.12",
         "Programming Language :: Python :: 3.13",
